@@ -4,7 +4,6 @@
 
 .hero-title {
   font-size: 56px;
-  font-weight: 700;
   line-height: 1.07;
   letter-spacing: 0.02em;
   text-align: center;
@@ -20,4 +19,10 @@
   letter-spacing: 0.04em;
   color: #ffffff;
   cursor: pointer;
+}
+
+.hero-button:hover,
+.hero-button:focus,
+.hero-button:active {
+  background-color: #404bbf;
 }
